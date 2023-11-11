@@ -34,7 +34,11 @@ $$
 
 
 # Solución en Scala:
-Una vez comprendidos los conceptos básicos del método Simpson, crearemos una función en Scala con el nombre de `integración `en donde aplicaremos dicho método para calcular el aproximado de cualquier función f(x).
+Una vez comprendidos los conceptos básicos del método Simpson, crearemos una función en Scala con el nombre de `integracion `en donde aplicaremos dicho método para calcular el aproximado de cualquier función f(x).
+
+### Tipo de dato que devolverá la función `integracion `
+Como y pudimos corroborar en el ejemplo anterior, el resultado que nos arroja el método Simpson es un numero real, por lo tanto y para tener una mayor aproximación al resultado, debemos Programar nuestra función `integracion ` para que regrese un valor de tipo Double (real), esto también para hacer posible que se pueda calcular de manera más precisa el margen de error que exista con nuestro resultado y el resultado deseado.
+
 
 ### ¿Cuáles son los parámetros que recibe la función? 
 
@@ -45,8 +49,8 @@ $$
 $$
 
 
-Notaremos que los parámetros que necesitamos para poder realizar cualquier integral son los siguientes:
-- Limites: Necesitamos los limites para trabajar nuestra integral, estos serian las variables a y b.
+Notaremos que son 3 los parámetros que necesitamos para poder realizar cualquier integral son los siguientes:
+- Limites: Dos de estos tres parámetros son los limites del intervalo sobre el cual se calculará la integral, estos vendrías a ser las variables a y b 
 ```scala
 val a = 3
 val b = 5
@@ -55,11 +59,19 @@ val b = 5
 ```scala
 def f(x: Double): Double = -x * x + 8 * x - 12
 ```
-- Media Aritmética (x̄): Como en nuestra función `integración ` estaremos ingresando los limites a y b para su calculo, podemos definir el calculo de la media aritmética (x̄) dentro del cuerpo nuestra funcion `integración `.
+
+Otros elementos que necesitaremos son la media aritmética (x̄), de la que recordemos necesitamos saber los limites de nuestra integral para poder calcularla, por ello podremos programar el calculo de esta variable dentro de nuestra función `integracion ` y guardar el resultado en una variable llamada "h" para poder colocar este valor en la formula general de Simpson
+
 ```scala
  val h = (a + b) / 2
 ```
-Una vez teniendo claros estos aspectos ya podemos empezar a codificar nuestra función `integración `, colocamos los parámetros a, b que son valores de tipo Double (real) y la función que deseamos integrar que recibe un parámetro de tipo Double (real) y nos retornara de igual manera un tipo de dato Double (real), posteriomente, definimos en el cuerpo de la funcion el calculo de la media aritmética (x̄) y la fórmula general de Simpson.
+
+Finalmente, nos quedaría programar la formula general de Simpson para que se realice la evaluación de la integral con los parámetros que estamos ingresando en esta la función `integracion ` y al resultado de la integración la guardaremos en la variable "result".
+```scala
+val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6
+  result
+```
+Una vez teniendo claros estos aspectos ya podemos empezar a codificar nuestra función `integracion `, colocamos los parámetros a, b que son valores de tipo Double (real) y la función que deseamos integrar que recibe un parámetro de tipo Double (real) y nos retornara de igual manera un tipo de dato Double (real), por lo tanto, definiremos que nuestra función `integracion ` también nos debe retornar un dato de tipo Double (real), dentro del cuerpo de la función definimos el calculo de la media aritmética (x̄) y la fórmula general de Simpson.
 
 Quedándonos de la siguiente manera:
 
