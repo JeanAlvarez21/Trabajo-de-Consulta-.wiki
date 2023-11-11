@@ -103,3 +103,29 @@ margenError(7.33, integracion(a,b,f))
 ***
 
 # Resolucion de los ejercicios planteados 
+Aproxima el valor de las siguientes integrales definidas usando la función
+integracion
+
+
+## Ejecicio 1: 
+
+$$
+\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33
+$$
+
+```scala
+val a = 3
+val b = 5
+def f(x: Double): Double = -x * x + 8 * x - 12
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6
+  result
+}
+integracion(a,b,f)    // Retorna: 7.333333333333333
+```
+### Margen de error de la aproximación: 
+```scala
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(7.33, integracion(a,b,f))  // Retorna: 0.0033333333333329662
+```
