@@ -87,7 +87,7 @@ Finalmente, podemos llamar la función `integracion ` de la siguiente manera:
 ```scala
 integracion(a,b,f)
 ```
-## Calculo del error que se presenta en cada aproximación
+### Calculo del error que se presenta en cada aproximación
 
 Como previamente se describió,  el tipo de dato que retorna la función `integracion ` es de tipo Double (real) para poder calcular el error que existe, para ello crearemos una función llamada `margenError` que recibirá 2 parámetros,  como lo son el valor deseado, y el valor obtenido con nuestra función `integracion `.
 
