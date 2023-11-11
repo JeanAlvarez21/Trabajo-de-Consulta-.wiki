@@ -91,7 +91,7 @@ integracion(a,b,f)
 
 Como previamente se describió,  el tipo de dato que retorna la función `integracion ` es de tipo Double (real) para poder calcular el error que existe, para ello crearemos una función llamada `margenError` que recibirá 2 parámetros,  como lo son el valor deseado, y el valor obtenido con nuestra función `integracion `.
 
-El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, de la siguiente forma:
+El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, en Scala queda expresado de la siguiente forma:
 ```scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 ```
