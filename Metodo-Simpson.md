@@ -252,5 +252,7 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
 integracion(a,b,f)   // Retorna: 0.7833333333333333
 ```
 ### Margen de error de la aproximación: 
+```scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(0.785398, integracion(a,b,f))  // Retorna: 0.0020646666666667146
+```
