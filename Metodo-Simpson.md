@@ -49,7 +49,7 @@ $$
 $$
 
 
-Notaremos que son 3 los parámetros que necesitamos para poder realizar cualquier integral son los siguientes:
+Notaremos que son 3 los parámetros que necesitamos para poder realizar cualquier integral, los cuales son los siguientes:
 - Limites: Dos de estos tres parámetros son los limites del intervalo sobre el cual se calculará la integral, estos vendrías a ser las variables a y b 
 ```scala
 val a = 3
