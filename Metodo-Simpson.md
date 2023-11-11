@@ -1,15 +1,24 @@
 ### Descripción:
-Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
-método estable lo siguiente:
+La integración numérica desempeña un papel fundamental en la aproximación de áreas bajo curvas, uno de los métodos de integración numérica se denomina como Simpson 1/3. El método Simpson se utiliza para aproximar el valor de una integral definida, gráficamente el método Simpson usa segmentos en forma de parábolas en lugar de líneas rectas para aproximar el área bajo la curva de una función. 
+
+Este método estable lo siguiente:
 
 
 $$
-\int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x¯) + f(b)}{6}
+\int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}
 $$
 
 
+En donde x̄ corresponde a:  
 
-En donde:
+$$ 
+x̄ = \frac{a + b}{2} 
+$$
 
- corresponde a:
 Un ejemplo de aproximación es el siguiente:
+
+$$
+\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33
+$$
+
+A pesar de que este método destaca por su simplicidad y eficacia, su rendimiento puede verse afectado por la naturaleza de la función y puede no ser la elección óptima en todos los casos.
