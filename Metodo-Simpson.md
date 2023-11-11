@@ -1,5 +1,7 @@
 ### Descripción:
-La integración numérica desempeña un papel fundamental en la aproximación de áreas bajo curvas, uno de los métodos de integración numérica se denomina como Simpson 1/3. El método Simpson se utiliza para aproximar el valor de una integral definida, gráficamente el método Simpson usa segmentos en forma de parábolas en lugar de líneas rectas para aproximar el área bajo la curva de una función. 
+La integración numérica desempeña un papel fundamental en la aproximación de áreas bajo curvas, uno de los métodos de integración numérica se denomina como Simpson 1/3. 
+
+El método Simpson se utiliza para aproximar el valor de una integral definida, destaca por su eficacia en el caso de funciones suaves y bien comportadas, además, gráficamente el método Simpson usa segmentos en forma de parábolas en lugar de líneas rectas para aproximar el área bajo la curva de una función. 
 
 Este método estable lo siguiente:
 
@@ -9,7 +11,7 @@ $$
 $$
 
 
-En donde x̄ corresponde a:  
+En donde x̄ es el punto medio entre los limites a y b, se obtiene de la siguiente forma:  
 
 $$ 
 x̄ = \frac{a + b}{2} 
