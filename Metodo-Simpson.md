@@ -100,3 +100,6 @@ Finalmente, para llamar esta función lo realizamos del siguiente modo:
 margenError(7.33, integracion(a,b,f))
 ```
 
+***
+
+# Resolucion de los ejercicios planteados 
