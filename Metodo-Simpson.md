@@ -66,7 +66,7 @@ Otros elementos que necesitaremos son la media aritmética (x̄), de la que reco
  val h = (a + b) / 2
 ```
 
-Finalmente, nos quedaría programar la formula general de Simpson para que se realice la evaluación de la integral con los parámetros que estamos ingresando en esta la función `integracion ` y al resultado de la integración la guardaremos en la variable "result".
+Ahora solo nos quedaría programar la formula general de Simpson para que se realice la evaluación de la integral con los parámetros que estamos ingresando en esta la función `integracion ` y al resultado de la integración la guardaremos en la variable "result".
 ```scala
 val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6
   result
@@ -81,5 +81,22 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6
   result
 }
-
 ```
+
+Finalmente, podemos llamar la función `integracion ` de la siguiente manera: 
+```scala
+integracion(a,b,f)
+```
+# Calculo del error que se presenta en cada aproximación
+
+Como previamente se describió,  el tipo de dato que retorna la función `integracion ` es de tipo Double (real) para poder calcular el error que existe, para ello crearemos una función llamada `margenError` que recibirá 2 parámetros,  como lo son el valor deseado, y el valor obtenido con nuestra función `integracion `.
+
+El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, de la siguiente forma:
+```scala
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+```
+Finalmente, para llamar esta función lo realizamos del siguiente modo:  
+```scala
+margenError(7.33, integracion(a,b,f))
+```
+
