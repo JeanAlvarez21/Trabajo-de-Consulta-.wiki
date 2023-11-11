@@ -37,7 +37,7 @@ $$
 Una vez comprendidos los conceptos básicos del método Simpson, crearemos una función en Scala con el nombre de `integracion `en donde aplicaremos dicho método para calcular el aproximado de cualquier función f(x).
 
 ### Tipo de dato que devolverá la función `integracion `
-Como y pudimos corroborar en el ejemplo anterior, el resultado que nos arroja el método Simpson es un numero real, por lo tanto y para tener una mayor aproximación al resultado, debemos Programar nuestra función `integracion ` para que regrese un valor de tipo Double (real), esto también para hacer posible que se pueda calcular de manera más precisa el margen de error que exista con nuestro resultado y el resultado deseado.
+Como y pudimos corroborar en el ejemplo anterior, el resultado que nos arroja el método Simpson es un numero real, por lo tanto y para tener una mayor aproximación al resultado, debemos programar nuestra función `integracion ` para que regrese un valor de tipo Double (real), esto también para hacer posible que se pueda calcular de manera más precisa el margen de error que exista con nuestro resultado y el resultado deseado.
 
 
 ### ¿Cuáles son los parámetros que recibe la función? 
