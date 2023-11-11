@@ -3,6 +3,7 @@ La integración numérica desempeña un papel fundamental en la aproximación de
 
 El método Simpson se utiliza para aproximar el valor de una integral definida, destaca por su eficacia en el caso de funciones suaves y bien comportadas, además, gráficamente el método Simpson usa segmentos en forma de parábolas en lugar de líneas rectas para aproximar el área bajo la curva de una función. 
 
+### Fórmula General:
 Este método estable lo siguiente:
 
 
@@ -17,6 +18,8 @@ $$
 x̄ = \frac{a + b}{2} 
 $$
 
+
+### Ejemplo: 
 Un ejemplo de aproximación es el siguiente:
 
 $$
